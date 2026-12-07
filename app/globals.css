@@ -31,20 +31,21 @@
    ───────────────────────────────────────────────────────────────────────── */
 
 :root {
-  /* Surfaces (light) */
-  --color-bg: #faf9f6;
-  --color-surface: #ffffff;
-  --color-surface-elevated: #f5f3ee;
-  --color-overlay: rgba(28, 26, 22, 0.42);
+  /* Surfaces (light) — ARM Liquid Glass (white-based for vivid gradient bleed) */
+  --color-bg: rgba(255, 255, 255, 0.58);
+  --color-surface: rgba(255, 255, 255, 0.40);
+  --color-surface-elevated: rgba(255, 255, 255, 0.55);
+  --color-overlay: rgba(8, 52, 56, 0.45);
+  --color-glass-edge: rgba(255, 255, 255, 0.78);
 
-  /* Text (light) */
-  --color-text: #1c1a16;
-  --color-text-muted: #5d594f;
-  --color-text-subtle: #7d786c;
+  /* Text (light) — ARM tokens */
+  --color-text: #121317;
+  --color-text-muted: #45474d;
+  --color-text-subtle: #7b7e88;
 
-  /* Borders (light) */
-  --color-border: #e7e3da;
-  --color-border-strong: #d2cdbf;
+  /* Borders (light) — ARM tokens */
+  --color-border: #e6eaf0;
+  --color-border-strong: #d0d5de;
 
   /* ---- Identidade de canal (#4094) -------------------------------------
    * A cor da faixa/ícone que marca DE ONDE veio a mensagem (aviso da esquina
@@ -58,49 +59,49 @@
   --color-canal-messenger: #0866ff;
   --color-canal-telegram: #0088cc;
 
-  /* Accent — Sage (11 stops) */
-  --color-accent-50: #f3f6f1;
-  --color-accent-100: #e4ebe0;
-  --color-accent-200: #c8d6c1;
-  --color-accent-300: #a4ba9a;
-  --color-accent-400: #82a077;
-  --color-accent-500: #67885d;
-  --color-accent-600: #506d48;
-  --color-accent-700: #41573b;
-  --color-accent-800: #374731;
-  --color-accent-900: #2f3c2b;
-  --color-accent-950: #171f15;
-  --color-accent: var(--color-accent-600);
+  /* Accent — Teal (11 stops, ARM — vivid, matching HTML prototype) */
+  --color-accent-50: #E4F3F0;
+  --color-accent-100: #c8e6e2;
+  --color-accent-200: #96cec7;
+  --color-accent-300: #5db3aa;
+  --color-accent-400: #2a9a90;
+  --color-accent-500: #189089;
+  --color-accent-600: #0D7377;
+  --color-accent-700: #0B6A6E;
+  --color-accent-800: #083838;
+  --color-accent-900: #08282A;
+  --color-accent-950: #041514;
+  --color-accent: var(--color-accent-500);
   --color-accent-fg: #ffffff;
-  --color-accent-soft: var(--color-accent-100);
+  --color-accent-soft: var(--color-accent-50);
   --color-accent-hover: var(--color-accent-700);
 
-  /* Neutrals — greige (11 stops, light) */
-  --color-neutral-50: #faf9f6;
-  --color-neutral-100: #f3f1ec;
-  --color-neutral-200: #e7e3da;
-  --color-neutral-300: #d2cdbf;
-  --color-neutral-400: #a9a395;
-  --color-neutral-500: #7d786c;
-  --color-neutral-600: #5d594f;
-  --color-neutral-700: #46433b;
-  --color-neutral-800: #2e2c26;
-  --color-neutral-900: #1c1a16;
-  --color-neutral-950: #0e0d0a;
+  /* Neutrals — cool grey (11 stops, ARM) */
+  --color-neutral-50: #f8f9fc;
+  --color-neutral-100: #eff2f7;
+  --color-neutral-200: #e6eaf0;
+  --color-neutral-300: #d0d5de;
+  --color-neutral-400: #9ca1ad;
+  --color-neutral-500: #7b7e88;
+  --color-neutral-600: #45474d;
+  --color-neutral-700: #33353b;
+  --color-neutral-800: #22242a;
+  --color-neutral-900: #121317;
+  --color-neutral-950: #090a0c;
 
-  /* States (light) */
-  --color-success: #5a8a5f;
-  --color-success-bg: rgba(90, 138, 95, 0.12);
-  --color-success-fg: #41673f;
-  --color-warning: #b07a2b;
-  --color-warning-bg: rgba(176, 122, 43, 0.12);
-  --color-warning-fg: #875a1a;
-  --color-error: #a94a3c;
-  --color-error-bg: rgba(169, 74, 60, 0.12);
-  --color-error-fg: #8a3a2e;
-  --color-info: #4a7a93;
-  --color-info-bg: rgba(74, 122, 147, 0.12);
-  --color-info-fg: #355d72;
+  /* States (light) — ARM */
+  --color-success: #157A5A;
+  --color-success-bg: rgba(21, 122, 90, 0.12);
+  --color-success-fg: #0d5a34;
+  --color-warning: #6b4a00;
+  --color-warning-bg: #fff3d6;
+  --color-warning-fg: #6b4a00;
+  --color-error: #B4472F;
+  --color-error-bg: rgba(180, 71, 47, 0.07);
+  --color-error-fg: #8e2a1c;
+  --color-info: #157A72;
+  --color-info-bg: rgba(21, 122, 114, 0.12);
+  --color-info-fg: #0B4F4A;
 
   /* Spacing (4-base) */
   --space-0: 0px;
@@ -118,20 +119,20 @@
   --space-24: 96px;
   --space-32: 128px;
 
-  /* Radius */
+  /* Radius — ARM */
   --radius-none: 0px;
-  --radius-sm: 4px;
-  --radius-md: 8px;
-  --radius-lg: 12px;
-  --radius-xl: 16px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
   --radius-full: 9999px;
 
-  /* Shadows — desaturated, neutral-based */
-  --shadow-xs: 0 1px 2px 0 rgba(20, 18, 14, 0.04);
-  --shadow-sm: 0 1px 2px 0 rgba(20, 18, 14, 0.05), 0 1px 1px 0 rgba(20, 18, 14, 0.03);
-  --shadow-md: 0 4px 12px -2px rgba(20, 18, 14, 0.06), 0 2px 4px -1px rgba(20, 18, 14, 0.04);
-  --shadow-lg: 0 12px 32px -6px rgba(20, 18, 14, 0.1), 0 4px 12px -2px rgba(20, 18, 14, 0.06);
-  --shadow-xl: 0 24px 48px -12px rgba(20, 18, 14, 0.16), 0 8px 16px -4px rgba(20, 18, 14, 0.08);
+  /* Shadows — glass-style with inset highlights (matching HTML prototype) */
+  --shadow-xs: 0 1px 2px 0 rgba(8, 52, 56, 0.04);
+  --shadow-sm: 0 1px 0 rgba(255, 255, 255, 0.95) inset, 0 -1px 0 rgba(255, 255, 255, 0.35) inset, 0 2px 6px rgba(8, 52, 56, 0.05);
+  --shadow-md: 0 1px 0 rgba(255, 255, 255, 0.95) inset, 0 -1px 0 rgba(255, 255, 255, 0.35) inset, 0 4px 12px -6px rgba(8, 52, 56, 0.15);
+  --shadow-lg: 0 1px 0 rgba(255, 255, 255, 0.95) inset, 0 -1px 0 rgba(255, 255, 255, 0.35) inset, 0 12px 32px -10px rgba(8, 52, 56, 0.20), 0 2px 6px rgba(8, 52, 56, 0.05);
+  --shadow-xl: 0 1px 0 rgba(255, 255, 255, 0.95) inset, 0 -1px 0 rgba(255, 255, 255, 0.35) inset, 0 24px 48px -12px rgba(8, 52, 56, 0.25), 0 8px 16px -4px rgba(8, 52, 56, 0.10);
 
   /* Density — Aerada */
   --density-row: 56px;
@@ -151,12 +152,12 @@
      produto pudesse consumir. Sem este par a lei era inimplementável, e foi por
      isso que todo overlay ficou sem movimento (ver o bloco de keyframes no fim
      deste arquivo). */
-  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-in-out: cubic-bezier(0.25, 0.1, 0.25, 1);
   --ease-out-slow: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
-  --duration-fast: 120ms;
-  --duration-base: 200ms;
+  --duration-fast: 140ms;
+  --duration-base: 220ms;
   --duration-slow: 320ms;
   --duration-spring: 420ms;
 
@@ -275,59 +276,55 @@
    (lib/branding/css.ts), que só ganha consumidor com a tela de marca.
    ───────────────────────────────────────────────────────────────────────── */
 [data-theme="light"] {
-  --color-bg: #faf9f6;
-  --color-surface: #ffffff;
-  --color-surface-elevated: #f5f3ee;
-  --color-overlay: rgba(28, 26, 22, 0.42);
-  --color-text: #1c1a16;
-  --color-text-muted: #5d594f;
-  --color-text-subtle: #7d786c;
-  --color-border: #e7e3da;
-  --color-border-strong: #d2cdbf;
-
-  /* ---- Identidade de canal (#4094) -------------------------------------
-   * A cor da faixa/ícone que marca DE ONDE veio a mensagem (aviso da esquina
-   * e logo da conversa). Token porque a mesma marca precisa ser legível nos
-   * DOIS temas: o tom de marca pensado para fundo claro some no escuro, e um
-   * hex cravado no componente obriga a repetir o par em cada consumidor.
-   * Os quatro passam no piso de componente da WCAG (3:1) contra o --color-bg
-   * do próprio tema — medido em lib/channels/marca-do-canal.test.ts. */
+  --color-bg: rgba(255, 255, 255, 0.58);
+  --color-surface: rgba(255, 255, 255, 0.40);
+  --color-surface-elevated: rgba(255, 255, 255, 0.55);
+  --color-overlay: rgba(8, 52, 56, 0.45);
+  --color-glass-edge: rgba(255, 255, 255, 0.78);
+  --color-text: #121317;
+  --color-text-muted: #45474d;
+  --color-text-subtle: #7b7e88;
+  --color-border: #e6eaf0;
+  --color-border-strong: #d0d5de;
   --color-canal-whatsapp: #128c4a;
   --color-canal-instagram: #c13584;
   --color-canal-messenger: #0866ff;
   --color-canal-telegram: #0088cc;
-  --color-accent: var(--color-accent-600);
+  --color-accent-500: #189089;
+  --color-accent-600: #0D7377;
+  --color-accent-700: #0B6A6E;
+  --color-accent: var(--color-accent-500);
   --color-accent-fg: #ffffff;
-  --color-accent-soft: var(--color-accent-100);
+  --color-accent-soft: var(--color-accent-50);
   --color-accent-hover: var(--color-accent-700);
-  --color-neutral-50: #faf9f6;
-  --color-neutral-100: #f3f1ec;
-  --color-neutral-200: #e7e3da;
-  --color-neutral-300: #d2cdbf;
-  --color-neutral-400: #a9a395;
-  --color-neutral-500: #7d786c;
-  --color-neutral-600: #5d594f;
-  --color-neutral-700: #46433b;
-  --color-neutral-800: #2e2c26;
-  --color-neutral-900: #1c1a16;
-  --color-neutral-950: #0e0d0a;
-  --color-success: #5a8a5f;
-  --color-success-bg: rgba(90, 138, 95, 0.12);
-  --color-success-fg: #41673f;
-  --color-warning: #b07a2b;
-  --color-warning-bg: rgba(176, 122, 43, 0.12);
-  --color-warning-fg: #875a1a;
-  --color-error: #a94a3c;
-  --color-error-bg: rgba(169, 74, 60, 0.12);
-  --color-error-fg: #8a3a2e;
-  --color-info: #4a7a93;
-  --color-info-bg: rgba(74, 122, 147, 0.12);
-  --color-info-fg: #355d72;
-  --shadow-xs: 0 1px 2px 0 rgba(20, 18, 14, 0.04);
-  --shadow-sm: 0 1px 2px 0 rgba(20, 18, 14, 0.05), 0 1px 1px 0 rgba(20, 18, 14, 0.03);
-  --shadow-md: 0 4px 12px -2px rgba(20, 18, 14, 0.06), 0 2px 4px -1px rgba(20, 18, 14, 0.04);
-  --shadow-lg: 0 12px 32px -6px rgba(20, 18, 14, 0.1), 0 4px 12px -2px rgba(20, 18, 14, 0.06);
-  --shadow-xl: 0 24px 48px -12px rgba(20, 18, 14, 0.16), 0 8px 16px -4px rgba(20, 18, 14, 0.08);
+  --color-neutral-50: #f8f9fc;
+  --color-neutral-100: #eff2f7;
+  --color-neutral-200: #e6eaf0;
+  --color-neutral-300: #d0d5de;
+  --color-neutral-400: #9ca1ad;
+  --color-neutral-500: #7b7e88;
+  --color-neutral-600: #45474d;
+  --color-neutral-700: #33353b;
+  --color-neutral-800: #22242a;
+  --color-neutral-900: #121317;
+  --color-neutral-950: #090a0c;
+  --color-success: #157A5A;
+  --color-success-bg: rgba(21, 122, 90, 0.12);
+  --color-success-fg: #0d5a34;
+  --color-warning: #6b4a00;
+  --color-warning-bg: #fff3d6;
+  --color-warning-fg: #6b4a00;
+  --color-error: #B4472F;
+  --color-error-bg: rgba(180, 71, 47, 0.07);
+  --color-error-fg: #8e2a1c;
+  --color-info: #189089;
+  --color-info-bg: rgba(24, 144, 137, 0.12);
+  --color-info-fg: #0B6A6E;
+  --shadow-xs: 0 1px 2px 0 rgba(8, 52, 56, 0.04);
+  --shadow-sm: 0 1px 0 rgba(255, 255, 255, 0.95) inset, 0 -1px 0 rgba(255, 255, 255, 0.35) inset, 0 2px 6px rgba(8, 52, 56, 0.05);
+  --shadow-md: 0 1px 0 rgba(255, 255, 255, 0.95) inset, 0 -1px 0 rgba(255, 255, 255, 0.35) inset, 0 4px 12px -6px rgba(8, 52, 56, 0.15);
+  --shadow-lg: 0 1px 0 rgba(255, 255, 255, 0.95) inset, 0 -1px 0 rgba(255, 255, 255, 0.35) inset, 0 12px 32px -10px rgba(8, 52, 56, 0.20), 0 2px 6px rgba(8, 52, 56, 0.05);
+  --shadow-xl: 0 1px 0 rgba(255, 255, 255, 0.95) inset, 0 -1px 0 rgba(255, 255, 255, 0.35) inset, 0 24px 48px -12px rgba(8, 52, 56, 0.25), 0 8px 16px -4px rgba(8, 52, 56, 0.10);
   --background: var(--color-bg);
   --foreground: var(--color-text);
   --card: var(--color-surface);
@@ -364,11 +361,12 @@
 }
 
 [data-theme="dark"] {
-  /* Surfaces (dark — drawn) */
-  --color-bg: #161510;
-  --color-surface: #1d1c17;
-  --color-surface-elevated: #272620;
-  --color-overlay: rgba(0, 0, 0, 0.55);
+  /* Surfaces (dark — semi-transparent for dark glass effect) */
+  --color-bg: rgba(10, 12, 16, 0.65);
+  --color-surface: rgba(18, 20, 26, 0.55);
+  --color-surface-elevated: rgba(28, 30, 38, 0.60);
+  --color-overlay: rgba(0, 0, 0, 0.60);
+  --color-glass-edge: rgba(255, 255, 255, 0.10);
 
   /* Text (dark) */
   --color-text: #f5f4ef;
@@ -391,35 +389,35 @@
   --color-canal-messenger: #60a5fa;
   --color-canal-telegram: #38bdf8;
 
-  /* Accent stays same hex stops; default shifts up for dark contrast */
-  --color-accent-50: #f3f6f1;
-  --color-accent-100: #e4ebe0;
-  --color-accent-200: #c8d6c1;
-  --color-accent-300: #a4ba9a;
-  --color-accent-400: #82a077;
-  --color-accent-500: #67885d;
-  --color-accent-600: #506d48;
-  --color-accent-700: #41573b;
-  --color-accent-800: #374731;
-  --color-accent-900: #2f3c2b;
-  --color-accent-950: #171f15;
+  /* Accent — Teal (dark, shifted up for contrast) */
+  --color-accent-50: #E4F3F0;
+  --color-accent-100: #c8e6e2;
+  --color-accent-200: #96cec7;
+  --color-accent-300: #5db3aa;
+  --color-accent-400: #2a9a90;
+  --color-accent-500: #157A72;
+  --color-accent-600: #0B6A6E;
+  --color-accent-700: #0B4F4A;
+  --color-accent-800: #083838;
+  --color-accent-900: #08282A;
+  --color-accent-950: #041514;
   --color-accent: var(--color-accent-400);
   --color-accent-fg: #161510;
-  --color-accent-soft: rgba(130, 160, 119, 0.16);
+  --color-accent-soft: rgba(42, 154, 144, 0.16);
   --color-accent-hover: var(--color-accent-300);
 
-  /* Neutrals — greige (11 stops, dark) */
-  --color-neutral-50: #f5f4ef;
-  --color-neutral-100: #e6e4dc;
-  --color-neutral-200: #bbb8ac;
-  --color-neutral-300: #8e8b7f;
-  --color-neutral-400: #605e54;
-  --color-neutral-500: #444239;
-  --color-neutral-600: #33312a;
-  --color-neutral-700: #272620;
-  --color-neutral-800: #1d1c17;
-  --color-neutral-900: #161510;
-  --color-neutral-950: #0c0b08;
+  /* Neutrals — cool grey (11 stops, dark) */
+  --color-neutral-50: #f8f9fc;
+  --color-neutral-100: #e0e3ea;
+  --color-neutral-200: #b0b5c0;
+  --color-neutral-300: #808590;
+  --color-neutral-400: #555860;
+  --color-neutral-500: #3a3d44;
+  --color-neutral-600: #2a2d33;
+  --color-neutral-700: #202228;
+  --color-neutral-800: #18191e;
+  --color-neutral-900: #111216;
+  --color-neutral-950: #09090c;
 
   /* States (dark) */
   --color-success: #82a077;
@@ -435,12 +433,12 @@
   --color-info-bg: rgba(125, 169, 191, 0.18);
   --color-info-fg: #9bbfd2;
 
-  /* Shadows — heavier in dark */
+  /* Shadows — dark glass with subtle inset highlights */
   --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
-  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.4), 0 1px 1px 0 rgba(0, 0, 0, 0.2);
-  --shadow-md: 0 4px 12px -2px rgba(0, 0, 0, 0.45), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
-  --shadow-lg: 0 12px 32px -6px rgba(0, 0, 0, 0.55), 0 4px 12px -2px rgba(0, 0, 0, 0.4);
-  --shadow-xl: 0 24px 48px -12px rgba(0, 0, 0, 0.65), 0 8px 16px -4px rgba(0, 0, 0, 0.5);
+  --shadow-sm: 0 1px 0 rgba(255, 255, 255, 0.06) inset, 0 -1px 0 rgba(255, 255, 255, 0.03) inset, 0 2px 6px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 1px 0 rgba(255, 255, 255, 0.06) inset, 0 -1px 0 rgba(255, 255, 255, 0.03) inset, 0 4px 12px -2px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 1px 0 rgba(255, 255, 255, 0.06) inset, 0 -1px 0 rgba(255, 255, 255, 0.03) inset, 0 12px 32px -6px rgba(0, 0, 0, 0.55), 0 4px 12px -2px rgba(0, 0, 0, 0.4);
+  --shadow-xl: 0 1px 0 rgba(255, 255, 255, 0.06) inset, 0 -1px 0 rgba(255, 255, 255, 0.03) inset, 0 24px 48px -12px rgba(0, 0, 0, 0.65), 0 8px 16px -4px rgba(0, 0, 0, 0.5);
 
   /* shadcn-compat aliases */
   --background: var(--color-bg);
@@ -512,7 +510,7 @@
   --color-text-muted: var(--color-text-muted);
   --color-text-subtle: var(--color-text-subtle);
 
-  /* Accent — Sage */
+  /* Accent — Teal (ARM) */
   --color-accent: var(--color-accent);
   --color-accent-foreground: var(--color-accent-fg);
   --color-accent-soft: var(--color-accent-soft);
@@ -529,7 +527,7 @@
   --color-accent-900: var(--color-accent-900);
   --color-accent-950: var(--color-accent-950);
 
-  /* Neutrals — greige */
+  /* Neutrals — cool grey (ARM) */
   --color-neutral-50: var(--color-neutral-50);
   --color-neutral-100: var(--color-neutral-100);
   --color-neutral-200: var(--color-neutral-200);
@@ -580,9 +578,10 @@
   --color-card: var(--color-surface);
   --color-card-foreground: var(--color-text);
 
-  /* Tipografia */
+  /* Tipografia — ARM: Google Sans Flex como primaria */
   --font-sans:
-    var(--font-atkinson), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    var(--font-google-sans-flex), var(--font-atkinson), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, sans-serif;
   --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
   /* Espaçamento. Os valores são px LITERAIS (`--space-6` = 24px), não rem — e
@@ -816,9 +815,22 @@
        o sticky de novo — consertar só um dos dois não conserta nada. */
     overflow-x: hidden;
     overflow-x: clip;
-    background-color: var(--color-bg);
+    /* ARM Liquid Glass: animated mesh gradient (subtle 60s drift) */
+    background:
+      radial-gradient(60vw 50vh at 8% -5%, #7fd6cb 0%, transparent 60%),
+      radial-gradient(55vw 55vh at 100% 0%, #8ec9f2 0%, transparent 58%),
+      radial-gradient(60vw 60vh at 95% 100%, #b9b2f2 0%, transparent 60%),
+      radial-gradient(55vw 50vh at 0% 95%, #f7dc98 0%, transparent 62%),
+      linear-gradient(160deg, #e6f4f1, #e9f0f8 55%, #f1eef9);
+    background-color: transparent;
+    background-attachment: fixed;
+    animation: arm-mesh-drift 60s ease-in-out infinite alternate;
+    @media (prefers-reduced-motion: reduce) {
+      animation: none;
+    }
     color: var(--color-text);
     font-family:
+      var(--font-google-sans-flex),
       var(--font-atkinson),
       ui-sans-serif,
       system-ui,
@@ -832,6 +844,7 @@
       "rlig" 1,
       "calt" 1,
       "ss01" 1;
+    font-variant-numeric: tabular-nums;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     text-rendering: optimizeLegibility;
@@ -929,6 +942,76 @@
     background-color: color-mix(in oklab, var(--color-border) 70%, var(--color-text-muted));
     background-clip: padding-box;
     border: 2px solid transparent;
+  }
+}
+
+/* ---- ARM Liquid Glass: body override -----------------------------------------
+   Outside @layer so it beats the bg-bg utility. backdrop-filter rules live in
+   arm-glass.css (separate file, not processed by Tailwind). */
+body.bg-bg {
+  background-color: transparent;
+}
+
+/* ARM: hover glow on accent buttons */
+[class~="bg-accent"]:hover,
+[class~="bg-primary"]:hover,
+button[class*="bg-accent"]:hover,
+button[class*="bg-primary"]:hover {
+  box-shadow:
+    0 0 0 1px rgba(24, 144, 137, 0.3),
+    0 0 20px -4px rgba(24, 144, 137, 0.35),
+    0 4px 12px -6px rgba(8, 52, 56, 0.2);
+  transition: box-shadow var(--duration-base) var(--ease-out);
+}
+[data-theme="dark"] [class~="bg-accent"]:hover,
+[data-theme="dark"] [class~="bg-primary"]:hover,
+[data-theme="dark"] button[class*="bg-accent"]:hover,
+[data-theme="dark"] button[class*="bg-primary"]:hover {
+  box-shadow:
+    0 0 0 1px rgba(24, 144, 137, 0.4),
+    0 0 24px -4px rgba(24, 144, 137, 0.45),
+    0 4px 12px -6px rgba(0, 0, 0, 0.3);
+}
+
+/* ARM: dark gradient for glass effect in dark theme */
+[data-theme="dark"] body {
+  background:
+    radial-gradient(60vw 50vh at 8% -5%, #1a4a45 0%, transparent 60%),
+    radial-gradient(55vw 55vh at 100% 0%, #1a3050 0%, transparent 58%),
+    radial-gradient(60vw 60vh at 95% 100%, #2a2545 0%, transparent 60%),
+    radial-gradient(55vw 50vh at 0% 95%, #3a3020 0%, transparent 62%),
+    linear-gradient(160deg, #0d1210, #0e1218 55%, #110f16);
+  background-color: transparent;
+  background-attachment: fixed;
+  animation: arm-mesh-drift-dark 60s ease-in-out infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-theme="dark"] body {
+    animation: none;
+  }
+}
+
+/* ARM: subtle mesh gradient animation (light) */
+@keyframes arm-mesh-drift {
+  0% {
+    background-position: 0% 0%;
+    background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%;
+  }
+  100% {
+    background-position: 2% 1%, -1% 2%, 1% -2%, -2% 1%, 0% 0%;
+    background-size: 105% 103%, 103% 105%, 104% 102%, 102% 104%, 100% 100%;
+  }
+}
+
+/* ARM: subtle mesh gradient animation (dark) */
+@keyframes arm-mesh-drift-dark {
+  0% {
+    background-position: 0% 0%;
+    background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%;
+  }
+  100% {
+    background-position: 1% 2%, -2% 1%, 2% -1%, -1% 2%, 0% 0%;
+    background-size: 104% 102%, 102% 104%, 103% 105%, 105% 103%, 100% 100%;
   }
 }
 

@@ -50,6 +50,13 @@ const atkinson = localFont({
   variable: "--font-atkinson",
 });
 
+const googleSansFlex = localFont({
+  src: "./fonts/google-sans-flex-latin.woff2",
+  display: "swap",
+  weight: "400 600",
+  variable: "--font-google-sans-flex",
+});
+
 const plexMono = localFont({
   src: [
     { path: "./fonts/ibm-plex-mono-400-latin-latin-ext.woff2", weight: "400", style: "normal" },
@@ -337,7 +344,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       lang="pt-BR"
       data-theme="light"
       suppressHydrationWarning
-      className={`${atkinson.variable} ${plexMono.variable}`}
+      className={`${googleSansFlex.variable} ${atkinson.variable} ${plexMono.variable}`}
     >
       <head>
         {/* Primeiro de tudo: a cor da instalação, antes do CSS e do script de tema. */}
@@ -350,6 +357,12 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         {/* Config pública do Supabase + marca resolvida, em runtime (imagem
             genérica self-host). */}
         <MarcaNoNavegador />
+        <style
+          id="arm-liquid-glass"
+          dangerouslySetInnerHTML={{
+            __html: `[class~="bg-background"],[class~="bg-card"]{backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%)}[class~="bg-surface"],[class~="bg-surface-elevated"],[class~="bg-muted"],[class~="bg-popover"]{backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%)}h1,h2,.text-2xl,.text-3xl,.text-4xl{font-weight:450;letter-spacing:-0.02em}h3,h4,.text-xl,.text-lg{font-weight:450}[class~="bg-card"],[class~="bg-surface"],[class~="bg-surface-elevated"],[class~="bg-popover"]{border-color:rgba(255,255,255,0.22)}[data-theme="dark"] [class~="bg-card"],[data-theme="dark"] [class~="bg-surface"],[data-theme="dark"] [class~="bg-surface-elevated"],[data-theme="dark"] [class~="bg-popover"]{border-color:rgba(255,255,255,0.07)}`,
+          }}
+        />
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
       </head>
       {/*
