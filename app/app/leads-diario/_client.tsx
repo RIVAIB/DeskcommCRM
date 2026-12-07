@@ -643,7 +643,7 @@ ${CATEGORIAS.map((cat) => { const c = s.byCategory[cat]; return `<tr><td>${displ
         <h2 className="mb-1 text-lg font-semibold text-text-primary">Reporte de fin de mes</h2>
         <p className="mb-4 text-sm text-text-muted">Usa el período elegido arriba. Incluye resumen, resultados por categoría, indicadores de conversión y detalle.</p>
         <div className="flex gap-3">
-          <button onClick={() => generateReport("pdf")} className="rounded-lg bg-text-primary px-4 py-2 text-sm font-medium text-white hover:opacity-90">
+          <button onClick={() => generateReport("pdf")} className="rounded-lg bg-accent px-4 py-2 text-sm font-medium text-white hover:bg-accent/90">
             Guardar como PDF
           </button>
           <button onClick={() => generateReport("word")} className="rounded-lg border border-border bg-surface px-4 py-2 text-sm font-medium text-text-primary hover:bg-surface-elevated">
