@@ -74,6 +74,9 @@ export const MODULOS_OPCIONAIS = [
   // RIVAIB ERP injection: POS extendido (multi-caja, gastos, devoluciones,
   // tickets) — extiende las comandas existentes del ARM.
   "pos_extendido",
+  // RIVAIB ERP injection: contador diario de leads por categoría y etapa,
+  // con histórico editable y evolución — independiente del pipeline de CRM.
+  "leads_diario",
 ] as const;
 export type ModuloOpcional = (typeof MODULOS_OPCIONAIS)[number];
 
@@ -102,6 +105,7 @@ export const MODULOS_OPCIONAIS_POR_FLAG = [
   "cold_call",
   "contabilidad",
   "pos_extendido",
+  "leads_diario",
 ] as const satisfies readonly ModuloOpcional[];
 
 /** A linha de cada módulo por FLAG em `platform_config`. O formato é o da CHECK da 0341.
@@ -158,6 +162,8 @@ export const CHAVE_DO_MODULO: Record<(typeof MODULOS_OPCIONAIS_POR_FLAG)[number]
   // RIVAIB: POS extendido — multi-caja, gastos, devoluciones, tickets.
   // Desligado por padrão.
   pos_extendido: "MODULO_POS_EXTENDIDO",
+  // RIVAIB: leads diario — contador por categoría y etapa. Desligado por padrão.
+  leads_diario: "MODULO_LEADS_DIARIO",
 };
 
 const LIGADO = "ligado";

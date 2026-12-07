@@ -525,6 +525,21 @@ export const NAV_CATALOG = [
     modulo: "financeiro",
   },
   {
+    // RIVAIB ERP injection: contador diario de leads — categorias × etapas,
+    // registro rápido, histórico editable, evolución por periodos. Módulo
+    // independiente del pipeline de CRM (Funis). Fica no hub de CRM ›
+    // "O dia a dia da venda", sem sidebar: é consulta de gestión, não
+    // operação diária do atendente.
+    href: "/app/leads-diario",
+    label: "Leads diario",
+    description: "Contador diario de leads por categoría y etapa, con histórico y evolución.",
+    icon: "ChartBar",
+    group: "crm",
+    section: "O dia a dia da venda",
+    minRole: "viewer",
+    modulo: "leads_diario",
+  },
+  {
     // O catálogo financeiro: contas, formas de pagamento e plano de contas.
     //
     // Fica em "Sua empresa" pelo mesmo motivo dos tipos de agendamento — é onde
