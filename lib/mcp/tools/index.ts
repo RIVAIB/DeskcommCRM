@@ -28,6 +28,7 @@ import {
   crmProposeLeadFieldsFromDocument,
 } from "./leads";
 import { crmGetPipelineForecast, crmListPipelines } from "./pipelines";
+import { diarioGetSummary, diarioRegisterLead, diarioGetEvolution } from "./leads-diario";
 import { crmSendWhatsappMessage } from "./messages";
 import { crmStartConversationAndSend } from "./start-conversation";
 import {
@@ -187,6 +188,10 @@ export const allTools: ReadonlyArray<McpToolDefinition> = [
   crmDraftProposal,
   // handoff (special)
   crmRequestHumanHandoff,
+  // RIVAIB: leads diario (módulo leads_diario)
+  diarioGetSummary,
+  diarioRegisterLead,
+  diarioGetEvolution,
 ] as unknown as ReadonlyArray<McpToolDefinition>;
 
 // Sanity: catalogo estatico (importavel por client) deve cobrir 1:1 os handlers.

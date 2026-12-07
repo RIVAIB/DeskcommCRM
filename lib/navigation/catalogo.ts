@@ -537,6 +537,21 @@ export const NAV_CATALOG = [
     modulo: "financeiro",
   },
   {
+    // RIVAIB ERP injection: contador diario de leads — categorias × etapas,
+    // registro rápido, histórico editable, evolución por periodos. Módulo
+    // independiente del pipeline de CRM (Funis). Fica no hub de CRM ›
+    // "O dia a dia da venda", sem sidebar: é consulta de gestión, não
+    // operação diária do atendente.
+    href: "/app/leads-diario",
+    label: "Leads diario",
+    description: "Contador diario de leads por categoría y etapa, con histórico y evolución.",
+    icon: "ChartBar",
+    group: "crm",
+    section: "O dia a dia da venda",
+    minRole: "viewer",
+    modulo: "leads_diario",
+  },
+  {
     // O catálogo financeiro: contas, formas de pagamento e plano de contas.
     //
     // Fica em "Sua empresa" pelo mesmo motivo dos tipos de agendamento — é onde
@@ -911,6 +926,34 @@ export const NAV_CATALOG = [
     section: "Dinheiro",
     minRole: "viewer",
     modulo: "honorarios",
+  },
+  {
+    // RIVAIB ERP injection: contabilidad formal — plan de cuentas, libro
+    // diario, reportes fiscales Bolivia, conciliación bancaria. Módulo
+    // independiente del "financeiro" del ARM (comandas/faturamento). Fica no
+    // hub de Análise › Dinheiro, sem sidebar: é consulta periódica do
+    // contador, não uso diário do atendente.
+    href: "/app/contabilidad",
+    label: "Contabilidad",
+    description: "Plan de cuentas, libro diario, reportes fiscales y conciliación bancaria.",
+    icon: "ChartBar",
+    group: "analise",
+    section: "Dinheiro",
+    minRole: "manager",
+    modulo: "contabilidad",
+  },
+  {
+    // RIVAIB ERP injection: POS extendido — multi-caja, gastos, devoluciones,
+    // tickets. Extiende las comandas existentes del ARM. Fica no hub de
+    // Análise › Dinheiro, sem sidebar: é consulta periódica.
+    href: "/app/pos",
+    label: "Punto de venta",
+    description: "Multi-caja, gastos operativos, devoluciones y tickets impresos.",
+    icon: "Receipt",
+    group: "analise",
+    section: "Dinheiro",
+    minRole: "viewer",
+    modulo: "pos_extendido",
   },
   {
     href: "/app/metrics",

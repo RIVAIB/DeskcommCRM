@@ -73,6 +73,16 @@ export const MODULOS_OPCIONAIS = [
   "cold_call",
   "painel_atendimento",
   "reservas_de_lugar",
+  // RIVAIB ERP injection: contabilidad formal (plan de cuentas, libro diario,
+  // reportes fiscales Bolivia, conciliación bancaria) — independiente del
+  // "financeiro" existente del ARM, que cubre comandas/faturamento.
+  "contabilidad",
+  // RIVAIB ERP injection: POS extendido (multi-caja, gastos, devoluciones,
+  // tickets) — extiende las comandas existentes del ARM.
+  "pos_extendido",
+  // RIVAIB ERP injection: contador diario de leads por categoría y etapa,
+  // con histórico editable y evolución — independiente del pipeline de CRM.
+  "leads_diario",
 ] as const;
 export type ModuloOpcional = (typeof MODULOS_OPCIONAIS)[number];
 
@@ -101,6 +111,9 @@ export const MODULOS_OPCIONAIS_POR_FLAG = [
   "cold_call",
   "painel_atendimento",
   "reservas_de_lugar",
+  "contabilidad",
+  "pos_extendido",
+  "leads_diario",
 ] as const satisfies readonly ModuloOpcional[];
 
 /** A linha de cada módulo por FLAG em `platform_config`. O formato é o da CHECK da 0341.
@@ -151,6 +164,14 @@ export const CHAVE_DO_MODULO: Record<(typeof MODULOS_OPCIONAIS_POR_FLAG)[number]
   // (régua do núcleo enxuto): quem não prospecta por telefone não carrega a tela
   // nem as rotas. Desligado, a porta some, a tela e as rotas respondem 404.
   cold_call: "MODULO_COLD_CALL",
+  // RIVAIB: contabilidad formal — plan de cuentas, libro diario, reportes
+  // fiscales, conciliación bancaria. Desligado por padrão.
+  contabilidad: "MODULO_CONTABILIDAD",
+  // RIVAIB: POS extendido — multi-caja, gastos, devoluciones, tickets.
+  // Desligado por padrão.
+  pos_extendido: "MODULO_POS_EXTENDIDO",
+  // RIVAIB: leads diario — contador por categoría y etapa. Desligado por padrão.
+  leads_diario: "MODULO_LEADS_DIARIO",
   // #3403: a tela de leitura de quem atende um número só. Quem atende bem pelo
   // Inbox não precisa dela (régua do núcleo enxuto). Desligado, a porta some e a
   // tela responde 404.
